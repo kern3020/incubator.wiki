@@ -2,6 +2,12 @@ To port bcbio-nextgen to the Common Workflow Language(CWL), which is currently b
 
 ## The current state of affairs 
 
+### relevant repository
+
+* **bcbio-nextgen** is the heart and soul of bcbio. If you're looking info source which does something biological computational, this is a good place to start. 
+* **bcbio-nextgen-vm** provides code to run bcbio via containers and VMs
+* **cloudbiolinux**: For our purposes we will be using this to retrieve data. 
+
 ### Setup
 
 In https://github.com/kern3020/incubator/blob/master/cloud/ you'll find the scripts I am using to setup a virtual machine. In addition to installing docker and importing a stable bcbio image, the bcbio-nextgen-vm project (which will be used to call the dockerified version) is installed as well as required ubuntu packages and pip modules. 
