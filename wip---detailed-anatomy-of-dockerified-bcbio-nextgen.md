@@ -10,3 +10,7 @@ In https://github.com/kern3020/incubator/blob/master/cloud/ you'll find the scri
 
 **bcbio_vm.py runfn** is used to call the dockerified version. It takes three positional positional arguments. 
 
+* fn_name is a function name. These are not fully qualified python function names. You'll find these strings defined in the main.py of the pipeline.  An example is "process_alignment". See https://github.com/chapmanb/bcbio-nextgen/blob/master/bcbio/pipeline/main.py#L148 for more examples.
+* parallel is a python dictionary and '_has information about parallelization strategy and this could be empty right now. Longer term it will store details about what files we need to grab to do the process and there is_
+_a little of that there right now (in `fresources` = file resources)_' from personal correspondence with Brad.
+* runargs is a python directory which is the data object which gets passed around. 
