@@ -1,4 +1,4 @@
-To port bcbio-nextgen to the Common Workflow Language(CWL), which is currently being defined, we need a detailed understanding of dockerified bcbio-nextgen. 
+To port bcbio-nextgen to the Common Workflow Language(CWL), which is currently being defined, we need a detailed understanding of dockerified bcbio-nextgen. This will enumerate the mount points, I/O, functions, etc.  The goal here is to provide a solid function for CWL. 
 
 ## The current state of affairs 
 
